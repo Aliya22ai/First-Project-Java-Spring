@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Getting Started: Serving Web Content</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<p th:text="'Hello, ' + ${name} + '!'"></p>
+
+<p>Welcome to my first Spring application.</p>
+
+<img th:src="@{/images/images.jpg}" width="400">
+
+</body>
+</html>
